@@ -1,0 +1,17 @@
+Adadi _x = 100 ::
+Adadi _y = 50 ::
+Adadi _sum = _x + _y ::
+Ashriya _pi = 3.14159 ::
+Ashriya _exp = 2.5E+10 ::
+Mantiqi _flag = True ::
+
+Agar ( _x > _y )
+{
+    output<- _x ::
+}
+Wagarna
+{
+    output<- _y ::
+}
+
+Wapas _sum ::

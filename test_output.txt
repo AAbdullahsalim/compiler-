@@ -1,0 +1,60 @@
+<KEYWORD, Adadi>
+<IDENTIFIER, _x>
+<OPERATOR, =>
+<NUMBER, 100>
+<PUNCTUATION, ::>
+<KEYWORD, Adadi>
+<IDENTIFIER, _y>
+<OPERATOR, =>
+<NUMBER, 50>
+<PUNCTUATION, ::>
+<KEYWORD, Adadi>
+<IDENTIFIER, _sum>
+<OPERATOR, =>
+<IDENTIFIER, _x>
+<OPERATOR, +>
+<IDENTIFIER, _y>
+<PUNCTUATION, ::>
+<KEYWORD, Ashriya>
+<IDENTIFIER, _pi>
+<OPERATOR, =>
+<NUMBER, 3.14159>
+<PUNCTUATION, ::>
+<KEYWORD, Ashriya>
+<IDENTIFIER, _exp>
+<OPERATOR, =>
+<NUMBER, 2.5E+10>
+<PUNCTUATION, ::>
+<KEYWORD, Mantiqi>
+<IDENTIFIER, _flag>
+<OPERATOR, =>
+<KEYWORD, True>
+<PUNCTUATION, ::>
+<KEYWORD, Agar>
+<PUNCTUATION, (>
+<IDENTIFIER, _x>
+<OPERATOR, >>
+<IDENTIFIER, _y>
+<PUNCTUATION, )>
+<PUNCTUATION, {>
+<OPERATOR, <>
+<OPERATOR, ->
+<IDENTIFIER, _x>
+<PUNCTUATION, ::>
+<PUNCTUATION, }>
+<KEYWORD, Wagarna>
+<PUNCTUATION, {>
+<OPERATOR, <>
+<OPERATOR, ->
+<IDENTIFIER, _y>
+<PUNCTUATION, ::>
+<PUNCTUATION, }>
+<KEYWORD, Wapas>
+<IDENTIFIER, _sum>
+<PUNCTUATION, ::>
+
+======================================================================
+ERRORS:
+======================================================================
+Line 10: Identifier 'output' must contain underscore
+Line 14: Identifier 'output' must contain underscore

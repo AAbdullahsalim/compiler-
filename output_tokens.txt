@@ -1,0 +1,65 @@
+<KEYWORD, Adadi>
+<KEYWORD, Marqazi>
+<PUNCTUATION, (>
+<PUNCTUATION, )>
+<PUNCTUATION, {>
+<KEYWORD, Adadi>
+<IDENTIFIER, _num>
+<OPERATOR, =>
+<NUMBER, 10>
+<PUNCTUATION, ::>
+<KEYWORD, Ashriya>
+<IDENTIFIER, num_>
+<OPERATOR, =>
+<NUMBER, -10.5E+12>
+<PUNCTUATION, ::>
+<KEYWORD, Ashriya>
+<IDENTIFIER, n_umber>
+<OPERATOR, =>
+<NUMBER, +9.3>
+<PUNCTUATION, ::>
+<KEYWORD, Harf>
+<IDENTIFIER, cou_se>
+<OPERATOR, =>
+<PUNCTUATION, ::>
+<KEYWORD, Matn>
+<IDENTIFIER, course_>
+<OPERATOR, =>
+<PUNCTUATION, ::>
+<KEYWORD, Mantiqi>
+<IDENTIFIER, _flag>
+<OPERATOR, =>
+<KEYWORD, True>
+<PUNCTUATION, ::>
+<KEYWORD, Agar>
+<PUNCTUATION, (>
+<IDENTIFIER, _flag>
+<PUNCTUATION, )>
+<OPERATOR, <>
+<OPERATOR, ->
+<PUNCTUATION, ::>
+<KEYWORD, Wagarna>
+<OPERATOR, ->
+<OPERATOR, >>
+<IDENTIFIER, _num>
+<PUNCTUATION, ::>
+<KEYWORD, Wapas>
+<NUMBER, 0>
+<PUNCTUATION, ::>
+<PUNCTUATION, }>
+
+======================================================================
+ERRORS:
+======================================================================
+Line 6: Invalid character '"'
+Line 6: Identifier 'c' must contain underscore
+Line 6: Invalid character '"'
+Line 7: Invalid character '"'
+Line 7: Identifier 'Compiler' must contain underscore
+Line 7: Identifier 'Construction' must contain underscore
+Line 7: Invalid character '"'
+Line 10: Identifier 'output' must contain underscore
+Line 10: Invalid character '"'
+Line 10: Identifier 'Ok' must contain underscore
+Line 10: Invalid character '"'
+Line 12: Identifier 'input' must contain underscore
